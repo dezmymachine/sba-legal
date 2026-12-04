@@ -17,7 +17,7 @@ const people = await getPeople();
     </p>
 
     <!-- stagger-grid: GSAP cascades each person card in sequentially -->
-    <div class="stagger-grid mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+    <div class="stagger-grid mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {
         people.map((p) => (
           <a href={`/people/${p.slug}`} class="group block" aria-label={`View profile of ${p.name}`}>

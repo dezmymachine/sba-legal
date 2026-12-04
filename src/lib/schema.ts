@@ -85,7 +85,9 @@ export function personLd(person: (typeof PEOPLE)[number], site: URL): Node {
     image: abs(person.image, site),
     worksFor: { "@id": firmId(site) },
     ...(person.focus && { knowsAbout: person.focus }),
-    alumniOf: person.alumniOf.map((name) => ({ "@type": "EducationalOrganization", name })),
+    ...(person.alumniOf.length > 0 && {
+      alumniOf: person.alumniOf.map((name) => ({ "@type": "EducationalOrganization", name })),
+    }),
     ...(person.memberOf && {
       memberOf: person.memberOf.map((name) => ({ "@type": "Organization", name })),
     }),

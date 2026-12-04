@@ -584,6 +584,22 @@ export const PEOPLE: {
       "Her areas of interest include medical law, international law, dispute resolution, and corporate and commercial transactional advisory services. With strong research, organisational and people skills, Abena brings her expertise to help each client navigate legal challenges and achieve their goals.",
     ],
   },
+  {
+    name: "Lucy Amoah",
+    title: "Secretary",
+    slug: "lucy-amoah",
+    email: "lucy.amoah@sbalegalconsult.com",
+    // Profile names her certificates but not the institutions.
+    alumniOf: [],
+    image: "/portraits/lucy_amoah.webp",
+    excerpt:
+      "Secretary with five years' experience in administrative support and legal office management.",
+    bio: [
+      "Lucy Amoah is a dedicated and highly organised Secretary at SBA Legal Consult, with five years of professional experience in administrative support and legal office management.",
+      "She holds a Certificate in Paralegal Studies and an Advanced Certificate in Alternative Dispute Resolution (ADR), and is currently pursuing a Bachelor of Arts in English Language.",
+      "With her knowledge of legal administration and strong organisational skills, Lucy plays an integral role in ensuring the smooth and efficient operations of the firm. Her responsibilities include preparing legal documents, filing court documents, managing office records, coordinating office activities, and providing effective administrative support to legal professionals.",
+    ],
+  },
 ];
 
 export const SITE = {
