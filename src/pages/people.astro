@@ -37,21 +37,21 @@ const heroImages = PAGE_HERO_IMAGES;
       </div>
 
       <!-- stagger-grid: GSAP cascades each person card in sequentially -->
-      <div class="stagger-grid mt-12 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="stagger-grid mx-auto mt-12 grid max-w-3xl gap-x-6 gap-y-10 sm:grid-cols-2 lg:max-w-none lg:grid-cols-6">
         {
           people.map((p) => (
-            <a href={`/people/${p.slug}`} class="group block" aria-label={`View profile of ${p.name}`}>
-              <div class="card-hover overflow-hidden">
+            <a href={`/people/${p.slug}`} class="group flex flex-col items-center text-center" aria-label={`View profile of ${p.name}`}>
+              <div class="card-hover square w-40 overflow-hidden sm:w-44">
                 <img
                   src={p.image}
-                  width="900"
-                  height="1200"
+                  width="400"
+                  height="500"
                   alt={p.name}
                   loading="lazy"
-                  class="aspect-[3/4] w-full object-cover"
+                  class="square aspect-[4/5] w-full object-cover"
                 />
               </div>
-              <div class="pt-4 text-left">
+              <div class="pt-4">
                 <p class="text-sm font-semibold text-[#16233A] group-hover:text-[#07678F]">
                   {p.name}
                 </p>

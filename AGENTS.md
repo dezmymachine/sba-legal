@@ -13,7 +13,7 @@
 - Structured data: `src/lib/schema.ts` builders. BaseLayout always emits the firm (`LegalService`, `@id` `/#firm`) and merges each page's `jsonLd` prop (Person on bios, Article on posts, Service on `/expertise/<slug>`, BreadcrumbList, WebSite on home) into one `@graph`. `src/pages/llms.txt.ts` generates `/llms.txt` from the same data.
 - Service pages: `src/pages/expertise/[slug].astro` from `SERVICES`; no people/advisers are shown on them (deliberate: org structure unconfirmed). Longer approved copy goes in a service's `body`.
 - Long-form text (design rule, from The Verge): any multi-paragraph copy (bios, practice pages, about, articles) uses `.prose-sba` (`src/styles/global.css`; articles via `ArticleBody.astro`). 65ch measure, 17–19px type, 1.75 line-height, 1.5em paragraph gap, left-aligned, underlined links, ≥20px mobile side gutters (`px-5`). Mark a lead paragraph with `.prose-lead`. Never hand-set paragraph size/spacing or use `t-body` for stacked paragraphs.
-- Images are WebP in `public/` (backgrounds ≤1920w, portraits 900×1200, homepage photos self-hosted in `public/images/`); keep each under 200KB and give every `<img>` width/height.
+- Images are WebP in `public/` (backgrounds ≤1920w, portraits 400×500 head-and-shoulders crops on white, shown small (≤192px wide), homepage photos self-hosted in `public/images/`); keep each under 200KB and give every `<img>` width/height.
 - Only content is `inspo/` (hand sketches + reference screenshots) plus scaffold. No test/lint/CI, no domain yet; staging first.
 
 ## Project intent — verified 2026-09-15

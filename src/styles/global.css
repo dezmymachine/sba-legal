@@ -89,6 +89,11 @@ button,
   border-radius: var(--radius) !important;
 }
 
+/* Staff portraits: square corners */
+.square {
+  border-radius: 0 !important;
+}
+
 /* ── Scroll reveal ────────────────────────────────────────────────────────────
    GSAP owns the animation; these classes are semantic markers only.
    The reduced-motion block ensures content is always visible without JS.       */
